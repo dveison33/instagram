@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MotoGestão ERP — Gestão Completa de Motocicletas</title>
+  <title>LM Veiculos - Sistema Financeiro</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Chart.js -->
@@ -98,7 +98,7 @@
         <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-slate-950 text-3xl shadow-lg shadow-amber-500/20 mb-4">
           <i class="fa-solid fa-motorcycle"></i>
         </div>
-        <h1 class="text-2xl font-extrabold tracking-tight text-white">MotoGestão <span class="text-amber-400">ERP</span></h1>
+        <h1 class="text-2xl font-extrabold tracking-tight text-white">LM Veiculos <span class="text-amber-400">ERP</span></h1>
         <p class="text-slate-400 text-xs mt-1">Sistema Empresarial para Compra & Venda de Motocicletas</p>
       </div>
 
@@ -107,14 +107,14 @@
           <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">Usuário / Login</label>
           <div class="relative">
             <i class="fa-solid fa-user absolute left-3.5 top-3.5 text-slate-500"></i>
-            <input type="text" id="login-user" value="lucas" required class="w-full bg-slate-950 border border-slate-800 focus:border-amber-500 rounded-xl pl-10 pr-4 py-2.5 text-sm text-white outline-none transition" placeholder="Digite seu usuário" />
+            <input type="text" id="login-user" value="admin" required class="w-full bg-slate-950 border border-slate-800 focus:border-amber-500 rounded-xl pl-10 pr-4 py-2.5 text-sm text-white outline-none transition" placeholder="Digite seu usuário" />
           </div>
         </div>
         <div>
           <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">Senha</label>
           <div class="relative">
             <i class="fa-solid fa-lock absolute left-3.5 top-3.5 text-slate-500"></i>
-            <input type="password" id="login-pass" value="lmveiculos" required class="w-full bg-slate-950 border border-slate-800 focus:border-amber-500 rounded-xl pl-10 pr-4 py-2.5 text-sm text-white outline-none transition" placeholder="••••••••" />
+            <input type="password" id="login-pass" value="1234" required class="w-full bg-slate-950 border border-slate-800 focus:border-amber-500 rounded-xl pl-10 pr-4 py-2.5 text-sm text-white outline-none transition" placeholder="••••••••" />
           </div>
         </div>
         <button type="submit" class="w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold py-3 rounded-xl shadow-lg shadow-amber-500/20 transition flex items-center justify-center gap-2">
@@ -142,7 +142,7 @@
             <i class="fa-solid fa-motorcycle"></i>
           </div>
           <div>
-            <div class="font-extrabold text-base text-white leading-tight">MotoGestão <span class="text-amber-400">ERP</span></div>
+            <div class="font-extrabold text-base text-white leading-tight">LM veiculos <span class="text-amber-400">ERP</span></div>
             <div id="store-name-badge" class="text-[11px] text-slate-400 truncate max-w-[140px]">Loja de Motocicletas</div>
           </div>
         </div>
@@ -377,8 +377,8 @@ async function loadAllData() {
     const adminUser = {
       id: 'USR-001',
       nome: 'Administrador',
-      login: 'admin',
-      senha: '1234',
+      login: 'Lucas',
+      senha: 'Lmveiculos',
       perfil: 'admin',
       ativo: true,
       permissoes: {
